@@ -1,0 +1,120 @@
+PAPER CODE EXAMINER DEPARTMENT TEL
+IOM105 Xiaofei Song IBSS
+2nd SEMESTER 2025/26 Case Study and Report
+Artificial Intelligence for
+Managerial Decision Making
+INSTRUCTIONS TO CANDIDATES
+1. Your work must be submitted electronically through Learning Mall Online by
+23:59, Friday, 22 May 2026 (China Standard Time, UTC/ GMT+8).
+2. This coursework will count for 40% of the final mark in this course.
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 1 of 6
+--- Page 1 ---
+General Instructions:
+In this individual coursework, you will assume the role of a data analyst and conduct a
+comprehensive data analysis on a real-world dataset. Using Python, you will apply one of
+modeling methods learned in the course (i.e., linear regression, clustering, or sentiment
+analysis) to uncover patterns and generate meaningful business insights.
+A sample.ipynb file is provided to help you build your coursework model.
+You should use and revise it with lab tutorial files for designing your coursework jupyter
+notebook particularly from the following sessions:
+Week 6 Data import
+Week 7 Process: cleaning, transfer, modeling, output, save outputs
+Week 8 Modeling: linear regression
+Week 9 Modeling: clustering
+Week 10 Modeling: sentiment analysis
+This coursework aims to assess your analytical thinking, technical skills, and ability to
+apply data analysis methods in a practical context.
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 2 of 6
+--- Page 2 ---
+Coursework Content Requirement:
+1. Cover Page (1 page, templated at the end of this guideline):
+2. Data Acquisition and File Handling (about 2 pages; marking weight: 20%)
+o Select one dataset (.csv or .txt) that suits your picked modelling method from
+Kaggle: https://www.kaggle.com/datasets
+o Provide Kaggle link (for example: ) of
+https://www.kaggle.com/datasets/dmahajanbe23/bmw-global-automotive-sales
+your selected dataset.
+o Introduce the dataset content (list of variables and definition of each variable) and
+sample size.
+o Explain how Python was used for file handling during the project. Detail the steps
+taken to transform the data into a suitable format for analysis (if applicable).
+3. Modeling (about 2 pages; 20%)
+o Present the data analysis and clearly explain your modeling process. Justify why the
+chosen method is appropriate for analyzing the dataset, and describe the modeling
+approach, including which variables are used and how they are incorporated into the
+model.
+o Explain the reasoning behind these methods and how they help in achieving the
+project's objectives.
+4. Results Interpretation (about 3 pages; 30%)
+o Present the results in tables/figures and explain what they represent.
+o Discuss the implications of these findings in your data context (e.g., firm sales
+management)
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 3 of 6
+--- Page 3 ---
+o Explain how this AI application process would contribute to the practice utilizing
+course learnt knowledges particularly form lecture 2 to 5.
+5. AI Reflection (about 1 page; 10%)
+o Discussion the benefits and limitations of using the AI modeling technique in your
+business context.
+o Reflection on how you use AI tools in helping data analysis and learning from this
+process
+Overall Coding/Writing Quality of Submission (20%; 10% each for ipynb file and
+word file)
+Submit TWO files:
+1) A .ipynb file named as StudentID_Name (e,g., 12345_TomSong.ipynb) which
+includes the Python code used for data importing, transformation, exploration, and
+analysis, ensure the code is well-commented.
+2) A written report, a StudentID_Name.docx word file.
+§ The report should be in 8-10 pages, excluding the cover page.
+§ Spacing: Double Spacing
+§ Font: Times New Roman; Size 12
+§ Margin: 2.54 cm per Side
+• All files must be written in English.
+Warning! If your files cannot be opened, is corrupt or is otherwise inaccessible, or
+your media contains malware, you will score ZERO for this part of the assignment.
+Please ensure you have created one or more back-up copies of your work in suitable
+places using appropriate mediums available to you, to avoid losing the work you may
+have already done.
+Writing tips:
+• Use concise sentences and short paragraphs to improve readability.
+• For graphics (such as figures and tables), number and provide titles of them properly.
+• Use data, examples, and/or cases to support your statements and arguments when
+it is necessary.
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 4 of 6
+--- Page 4 ---
+Individual Coursework Marking Guidelines
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 5 of 6
+--- Page 5 ---
+XI’AN JIAOTONG-LIVERPOOL UNIVERSITY
+西 交 利 物 浦 大 学
+COURSEWORK SUBMISSION COVER SHEET
+Name
+Student Number
+Programme
+Module Title
+Module Code
+Assignment Title
+Submission Deadline
+Module Leader
+By uploading or submitting this coursework submission cover sheet, I certify the following:
+• I have read and understood the definitions of collusion, copying, plagiarism,
+dishonest use of data, and academic offences involving Artificial Intelligence (AI)
+as outlined in the Academic Integrity Policy of Xi’an Jiaotong-Liverpool
+University.
+• This work is my own, original work produced specifically for this assignment. It
+does not misrepresent the work of another person or institution, nor does it present
+the work generated by AI as my own. Additionally, it is a submission that has not
+been previously published, or submitted to another module.
+• This work is not the product of unauthorized collaboration between me and others.
+• This work is free of embellished or fabricated data.
+I understand that collusion, copying, plagiarism, dishonest use of data, academic offences involving
+AI, and submitting procured work are serious academic misconduct. By uploading or submitting
+this cover sheet, I acknowledge that I am subject to disciplinary action if I am found to have
+committed such acts.
+Signature …………………………………… Date …………………………………………………
+For Academic Date Received Working Days Late Penalty1
+Office use:
+1 Please refer to clause 43 (i), (ii) and (iii) of the Code of Practice on Assessment for the standard
+system of penalties for the late submission of assessment work based on working days.
+PAPER CODE: IOM105/25-26/S2/Individual Coursework Page 6 of 6
+--- Page 6 ---

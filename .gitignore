@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+.trae/
+*.pyc
+__pycache__/
+.DS_Store
+Untitled.ipynb
